@@ -72,6 +72,10 @@ You can also turn on **Notify me after every check**, and add a **webhook**.
   <img src="docs/screenshots/desk-error-dark.png" alt="A site that blocked the check" width="440">
 </p>
 
+<p align="center">
+  <img src="docs/screenshots/android-screens.jpg" alt="Blinkless for Android: Home, Before and After, light theme" width="900">
+</p>
+
 ## How to install
 
 Download the files from the **[latest release](../../releases/latest)**.
