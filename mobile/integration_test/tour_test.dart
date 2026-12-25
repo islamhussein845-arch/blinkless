@@ -59,6 +59,11 @@ void main() {
       await wait(0.6);
     }
 
+    Future<void> back() async {
+      tester.state<NavigatorState>(find.byType(Navigator).first).pop();
+      await wait(1.2);
+    }
+
     Future<void> tap(Finder f) async {
       await tester.tap(f.first, warnIfMissed: false);
       await wait(1.0);
@@ -76,19 +81,23 @@ void main() {
     await scroll(-700, 2.5);
     await wait(1.5);
     await scroll(1600, 2);
-    await tap(find.byTooltip('Back'));
+    await back();
     await tap(find.text('Concert tickets'));
     debugPrint('TOUR blocked-dark');
     await wait(3);
-    await tap(find.byTooltip('Back'));
+    await back();
     await tap(find.text('New monitor'));
     debugPrint('TOUR editor-dark');
     await wait(1);
-    await tester.enterText(find.byType(TextField).first, 'https://egy.voxcinemas.com/showtimes');
+    await tester.tap(find.byType(EditableText).first);
+    await wait(0.5);
+    await tester.enterText(find.byType(EditableText).first, 'https://egy.voxcinemas.com/showtimes');
     await wait(2);
     await scroll(-500, 2);
     await wait(1.5);
-    await tap(find.byTooltip('Cancel'));
+    FocusManager.instance.primaryFocus?.unfocus();
+    await wait(0.8);
+    await back();
     await tap(find.byTooltip('Settings'));
     debugPrint('TOUR settings-dark');
     await wait(2);
@@ -96,7 +105,7 @@ void main() {
     await tap(find.text('Light'));
     debugPrint('TOUR settings-light');
     await wait(2);
-    await tap(find.byTooltip('Back'));
+    await back();
     debugPrint('TOUR home-light');
     await wait(3);
     await tap(find.text('VOX Avatar showtimes'));
