@@ -119,94 +119,95 @@ Preparing "Install CMake 3.22.1 v.3.22.1".
 Installing CMake 3.22.1 in /usr/local/lib/android/sdk/cmake/3.22.1
 "Install CMake 3.22.1 v.3.22.1" complete.
 "Install CMake 3.22.1 v.3.22.1" finished.
-Running Gradle task 'assembleProfile'...                          334.3s
-✓ Built build/app/outputs/flutter-apk/app-profile.apk (53.5MB)
-Installing build/app/outputs/flutter-apk/app-profile.apk...        647ms
-D/HostConnection( 7858): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
-W/kless.blinkles( 7858): Accessing hidden method Landroid/app/ActivityThread;->currentActivityThread()Landroid/app/ActivityThread; (greylist, linking, allowed)
-W/kless.blinkles( 7858): Accessing hidden method Landroid/app/ActivityThread;->getActivity(Landroid/os/IBinder;)Landroid/app/Activity; (greylist, linking, allowed)
-VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:41611/H2I_lVl1u0Q=/
-VMServiceFlutterDriver: Isolate found with number: 3885434970103479
-VMServiceFlutterDriver: Isolate 3885434970103479 is runnable.
+Running Gradle task 'assembleProfile'...                          277.9s
+✓ Built build/app/outputs/flutter-apk/app-profile.apk (53.4MB)
+Installing build/app/outputs/flutter-apk/app-profile.apk...        417ms
+I/flutter ( 7883): [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(105)] Using the Impeller rendering backend (OpenGLES).
+D/HostConnection( 7883): HostConnection::get() New Host Connection established 0x7aa4446a3810, tid 7939
+D/HostConnection( 7883): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+D/EGL_emulation( 7883): eglCreateContext: 0x7aa4346bb5a0: maj 3 min 0 rcv 3
+D/EGL_emulation( 7883): eglMakeCurrent: 0x7aa4346bb5a0: ver 3 0 (tinfo 0x7aa3d46e28f0) (first time)
+I/Gralloc4( 7883): mapper 4.x is not supported
+D/HostConnection( 7883): createUnique: call
+D/HostConnection( 7883): HostConnection::get() New Host Connection established 0x7aa4446a2910, tid 7947
+D/HostConnection( 7883): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+W/kless.blinkles( 7883): Accessing hidden method Landroid/app/ActivityThread;->currentActivityThread()Landroid/app/ActivityThread; (greylist, linking, allowed)
+W/kless.blinkles( 7883): Accessing hidden method Landroid/app/ActivityThread;->getActivity(Landroid/os/IBinder;)Landroid/app/Activity; (greylist, linking, allowed)
+I/kless.blinkles( 7883): Background young concurrent copying GC freed 36450(3124KB) AllocSpace objects, 0(0B) LOS objects, 88% free, 3040KB/26MB, paused 20us total 146.550ms
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:40027/JYD8HxvorAM=/
+VMServiceFlutterDriver: Isolate found with number: 5342308234319127
+VMServiceFlutterDriver: Isolate 5342308234319127 is runnable.
 VMServiceFlutterDriver: Isolate is paused at start.
 VMServiceFlutterDriver: Attempting to resume isolate
-I/flutter ( 7858): 00:00 +0: tour
+I/flutter ( 7883): 00:00 +0: tour
 VMServiceFlutterDriver: Connected to Flutter application.
-D/WM-SystemJobScheduler( 7858): Scheduling work ID 4d794b78-670f-4225-b200-2db43d0b5137Job ID 0
-D/WM-GreedyScheduler( 7858): Starting tracking for 4d794b78-670f-4225-b200-2db43d0b5137
-D/WM-WorkConstraintsTrack( 7858): NetworkRequestConstraintController register shared callback
-D/WM-SystemJobService( 7858): onStartJob for WorkGenerationalId(workSpecId=4d794b78-670f-4225-b200-2db43d0b5137, generation=0)
-D/WM-PackageManagerHelper( 7858): androidx.work.impl.background.systemalarm.RescheduleReceiver enabled
-D/WM-WorkConstraintsTrack( 7858): NetworkRequestConstraintController onCapabilitiesChanged callback
-D/WM-WorkConstraintsTrack( 7858): Not dispatching constraint state yet: isBlocked=null, capabilitiesInitialized=true
-D/WM-WorkConstraintsTrack( 7858): NetworkRequestConstraintController onBlockedStatusChanged callback false
-D/WM-Processor( 7858): Processor: processing WorkGenerationalId(workSpecId=4d794b78-670f-4225-b200-2db43d0b5137, generation=0)
-D/WM-GreedyScheduler( 7858): Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=4d794b78-670f-4225-b200-2db43d0b5137, generation=0)
-D/WM-Processor( 7858): Work WorkGenerationalId(workSpecId=4d794b78-670f-4225-b200-2db43d0b5137, generation=0) is already enqueued for processing
-D/WM-WorkerWrapper( 7858): Starting work for dev.fluttercommunity.workmanager.BackgroundWorker
-D/HostConnection( 7858): HostConnection::get() New Host Connection established 0x781758022390, tid 7936
-D/HostConnection( 7858): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
-E/flutter ( 7858): [ERROR:flutter/impeller/toolkit/egl/egl.cc(56)] EGL Error: Success (12288) in ../../../flutter/impeller/toolkit/egl/display.cc:161
-E/flutter ( 7858): [ERROR:flutter/impeller/toolkit/egl/egl.cc(56)] EGL Error: Success (12288) in ../../../flutter/impeller/toolkit/egl/display.cc:161
-D/EGL_emulation( 7858): eglCreateContext: 0x781748063c50: maj 3 min 0 rcv 3
-D/EGL_emulation( 7858): eglCreateContext: 0x781748066380: maj 3 min 0 rcv 3
-D/EGL_emulation( 7858): eglMakeCurrent: 0x781748066380: ver 3 0 (tinfo 0x7816e809e3b0) (first time)
-I/flutter ( 7858): [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(105)] Using the Impeller rendering backend (OpenGLES).
-D/HostConnection( 7858): HostConnection::get() New Host Connection established 0x781758021490, tid 7937
-D/HostConnection( 7858): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
-D/EGL_emulation( 7858): eglMakeCurrent: 0x781748066380: ver 3 0 (tinfo 0x7816e809dba0) (first time)
-I/OpenGLRenderer( 7858): Davey! duration=715ms; Flags=0, IntendedVsync=402764240888, Vsync=402764240888, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=402766780285, AnimationStart=402766781530, PerformTraversalsStart=402766782088, DrawStart=402767182221, SyncQueued=402767752553, SyncStart=402768581175, IssueDrawCommandsStart=402768816684, SwapBuffers=403406217588, FrameCompleted=403480587446, DequeueBufferDuration=4980898, QueueBufferDuration=410245, GpuCompleted=0, 
-I/WM-WorkerWrapper( 7858): Worker result SUCCESS for Work [ id=4d794b78-670f-4225-b200-2db43d0b5137, tags={ dev.fluttercommunity.workmanager.BackgroundWorker } ]
-D/HostConnection( 7858): HostConnection::get() New Host Connection established 0x7817580228d0, tid 7858
-D/HostConnection( 7858): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
-D/WM-Processor( 7858): Processor 4d794b78-670f-4225-b200-2db43d0b5137 executed; reschedule = false
-D/WM-SystemJobService( 7858): 4d794b78-670f-4225-b200-2db43d0b5137 executed on JobScheduler
-D/WM-GreedyScheduler( 7858): Stopping tracking for WorkGenerationalId(workSpecId=4d794b78-670f-4225-b200-2db43d0b5137, generation=0)
-D/WM-SystemJobService( 7858): onStopJob for WorkGenerationalId(workSpecId=4d794b78-670f-4225-b200-2db43d0b5137, generation=0)
-D/WM-GreedyScheduler( 7858): Cancelling work ID 4d794b78-670f-4225-b200-2db43d0b5137
-D/WM-SystemJobScheduler( 7858): Scheduling work ID 4d794b78-670f-4225-b200-2db43d0b5137Job ID 1
-D/WM-WorkConstraintsTrack( 7858): NetworkRequestConstraintController unregister shared callback
-D/ProfileInstaller( 7858): Installing profile for com.blinkless.blinkless
-I/flutter ( 7858): TOUR home-dark
-I/flutter ( 7858): TOUR detail-dark
-I/flutter ( 7858): TOUR blocked-dark
-I/flutter ( 7858): TOUR editor-dark
-I/flutter ( 7858): Bad state: No element
-I/flutter ( 7858): #0      Iterable.first (dart:core/iterable.dart:663)
-I/flutter ( 7858): #1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383)
-I/flutter ( 7858): #3      ExpandIterator.moveNext (dart:_internal/iterable.dart:507)
-I/flutter ( 7858): #4      SetBase.addAll (dart:collection/set.dart:58)
-I/flutter ( 7858): #5      _Set.addAll (dart:_compact_hash:1191)
-I/flutter ( 7858): #6      new LinkedHashSet.of (dart:collection/linked_hash_set.dart:193)
-I/flutter ( 7858): #7      Iterable.toSet (dart:core/iterable.dart:532)
-I/flutter ( 7858): #8      _DescendantFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1780)
-I/flutter ( 7858): #9      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030)
-I/flutter ( 7858): #10     WidgetController.state (package:flutter_test/src/controller.dart:931)
-I/flutter ( 7858): #11     WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1126)
-I/flutter ( 7858): #13     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74)
-I/flutter ( 7858): #14     WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1125)
-I/flutter ( 7858): #15     WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1161)
-I/flutter ( 7858): #17     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74)
-I/flutter ( 7858): #18     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1160)
-I/flutter ( 7858): #19     main.<anonymous closure> (file:///home/runner/work/blinkless/blinkless/mobile/integration_test/tour_test.dart:87)
-I/flutter ( 7858): <asynchronous suspension>
-I/flutter ( 7858): #20     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192)
-I/flutter ( 7858): <asynchronous suspension>
-I/flutter ( 7858): #21     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968)
-I/flutter ( 7858): <asynchronous suspension>
-I/flutter ( 7858): #22     TestWidgetsFlutterBinding._createTestCompletionHandler.<anonymous closure> (package:flutter_test/src/binding.dart:1723)
-I/flutter ( 7858): <asynchronous suspension>
-I/flutter ( 7858): (elided 3 frames from dart:async and dart:async-patch)
-I/flutter ( 7858): 00:31 +0: tour [E]
-I/flutter ( 7858):   Test failed. See exception logs above.
-I/flutter ( 7858):   The test description was: tour
-I/flutter ( 7858):   
-I/flutter ( 7858): 00:31 +0 -1: (tearDownAll)
-I/flutter ( 7858): 00:31 +1 -1: Some tests failed.
-Failure Details:
-Failure in method: tour
-Instance of 'FlutterErrorDetails'
-end of failure 1
-
-
-
+D/WM-SystemJobScheduler( 7883): Scheduling work ID 570790db-04ff-40fc-ade0-c9c3611ee071Job ID 0
+D/WM-GreedyScheduler( 7883): Starting tracking for 570790db-04ff-40fc-ade0-c9c3611ee071
+D/WM-WorkConstraintsTrack( 7883): NetworkRequestConstraintController register shared callback
+D/WM-PackageManagerHelper( 7883): androidx.work.impl.background.systemalarm.RescheduleReceiver enabled
+D/WM-WorkConstraintsTrack( 7883): NetworkRequestConstraintController onCapabilitiesChanged callback
+D/WM-WorkConstraintsTrack( 7883): Not dispatching constraint state yet: isBlocked=null, capabilitiesInitialized=true
+D/WM-WorkConstraintsTrack( 7883): NetworkRequestConstraintController onBlockedStatusChanged callback false
+D/WM-GreedyScheduler( 7883): Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=570790db-04ff-40fc-ade0-c9c3611ee071, generation=0)
+D/WM-Processor( 7883): Processor: processing WorkGenerationalId(workSpecId=570790db-04ff-40fc-ade0-c9c3611ee071, generation=0)
+D/WM-WorkerWrapper( 7883): Starting work for dev.fluttercommunity.workmanager.BackgroundWorker
+D/WM-SystemJobService( 7883): onStartJob for WorkGenerationalId(workSpecId=570790db-04ff-40fc-ade0-c9c3611ee071, generation=0)
+D/WM-Processor( 7883): Work WorkGenerationalId(workSpecId=570790db-04ff-40fc-ade0-c9c3611ee071, generation=0) is already enqueued for processing
+D/HostConnection( 7883): HostConnection::get() New Host Connection established 0x7aa4446a5d90, tid 8032
+I/WM-WorkerWrapper( 7883): Worker result SUCCESS for Work [ id=570790db-04ff-40fc-ade0-c9c3611ee071, tags={ dev.fluttercommunity.workmanager.BackgroundWorker } ]
+D/HostConnection( 7883): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+E/flutter ( 7883): [ERROR:flutter/impeller/toolkit/egl/egl.cc(56)] EGL Error: Success (12288) in ../../../flutter/impeller/toolkit/egl/display.cc:161
+E/flutter ( 7883): [ERROR:flutter/impeller/toolkit/egl/egl.cc(56)] EGL Error: Success (12288) in ../../../flutter/impeller/toolkit/egl/display.cc:161
+D/EGL_emulation( 7883): eglCreateContext: 0x7aa434716250: maj 3 min 0 rcv 3
+D/EGL_emulation( 7883): eglCreateContext: 0x7aa434716d50: maj 3 min 0 rcv 3
+D/EGL_emulation( 7883): eglMakeCurrent: 0x7aa434716d50: ver 3 0 (tinfo 0x7aa3d4724470) (first time)
+I/flutter ( 7883): [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(105)] Using the Impeller rendering backend (OpenGLES).
+D/HostConnection( 7883): HostConnection::get() New Host Connection established 0x7aa4446a3390, tid 8033
+D/HostConnection( 7883): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+D/EGL_emulation( 7883): eglMakeCurrent: 0x7aa434716d50: ver 3 0 (tinfo 0x7aa3d4737730) (first time)
+D/HostConnection( 7883): HostConnection::get() New Host Connection established 0x7aa4446a5cd0, tid 7883
+D/HostConnection( 7883): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+D/WM-Processor( 7883): Processor 570790db-04ff-40fc-ade0-c9c3611ee071 executed; reschedule = false
+D/WM-GreedyScheduler( 7883): Stopping tracking for WorkGenerationalId(workSpecId=570790db-04ff-40fc-ade0-c9c3611ee071, generation=0)
+D/WM-SystemJobService( 7883): 570790db-04ff-40fc-ade0-c9c3611ee071 executed on JobScheduler
+D/WM-GreedyScheduler( 7883): Cancelling work ID 570790db-04ff-40fc-ade0-c9c3611ee071
+D/WM-SystemJobService( 7883): onStopJob for WorkGenerationalId(workSpecId=570790db-04ff-40fc-ade0-c9c3611ee071, generation=0)
+D/WM-SystemJobScheduler( 7883): Scheduling work ID 570790db-04ff-40fc-ade0-c9c3611ee071Job ID 1
+D/WM-WorkConstraintsTrack( 7883): NetworkRequestConstraintController unregister shared callback
+D/ProfileInstaller( 7883): Installing profile for com.blinkless.blinkless
+I/flutter ( 7883): TOUR home-dark
+I/flutter ( 7883): TOUR detail-dark
+I/flutter ( 7883): TOUR blocked-dark
+I/flutter ( 7883): TOUR editor-dark
+I/AssistStructure( 7883): Flattened final assist data: 456 bytes, containing 1 windows, 3 views
+I/flutter ( 7883): 
+I/flutter ( 7883): Warning: A call to timedDrag() with finder "Found 1 widget with type "Scrollable" (ignoring all but last): [
+I/flutter ( 7883):   Instance of 'StatefulElement',
+I/flutter ( 7883): ]" derived an Offset (Instance of 'Offset') that would not hit test on the specified widget.
+I/flutter ( 7883): Maybe the widget is actually off-screen, or another widget is obscuring it, or the widget cannot receive pointer events.
+I/flutter ( 7883): Indeed, Instance of 'Offset' is outside the bounds of the root of the render tree, Instance of 'Size'.
+I/flutter ( 7883): The finder corresponds to this RenderBox: Instance of 'RenderPointerListener'
+I/flutter ( 7883): The hit test result at that offset is: Instance of 'HitTestResult'
+I/flutter ( 7883): #0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2164)
+I/flutter ( 7883): #1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1946)
+I/flutter ( 7883): #2      WidgetController.timedDrag (package:flutter_test/src/controller.dart:1752)
+I/flutter ( 7883): #3      main.<anonymous closure>.scroll (file:///home/runner/work/blinkless/blinkless/mobile/integration_test/tour_test.dart:58)
+I/flutter ( 7883): #4      main.<anonymous closure> (file:///home/runner/work/blinkless/blinkless/mobile/integration_test/tour_test.dart:96)
+I/flutter ( 7883): <asynchronous suspension>
+I/flutter ( 7883): #5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192)
+I/flutter ( 7883): <asynchronous suspension>
+I/flutter ( 7883): #6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968)
+I/flutter ( 7883): <asynchronous suspension>
+I/flutter ( 7883): #7      TestWidgetsFlutterBinding._createTestCompletionHandler.<anonymous closure> (package:flutter_test/src/binding.dart:1723)
+I/flutter ( 7883): <asynchronous suspension>
+I/flutter ( 7883): To silence this warning, pass "warnIfMissed: false" to "timedDrag()".
+I/flutter ( 7883): To make this warning fatal, set WidgetController.hitTestWarningShouldBeFatal to true.
+I/flutter ( 7883): 
+I/flutter ( 7883): TOUR settings-dark
+I/flutter ( 7883): TOUR settings-light
+I/flutter ( 7883): TOUR home-light
+I/flutter ( 7883): TOUR detail-light
+I/flutter ( 7883): TOUR end
+I/flutter ( 7883): 01:03 +1: (tearDownAll)
+I/flutter ( 7883): 01:03 +2: All tests passed!
+All tests passed.
