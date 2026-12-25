@@ -1,0 +1,54 @@
+name: Release
+# Builds the public apps from this repository (free fonts and the built-in chime only) and publishes them as a GitHub release.
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  windows:
+    runs-on: windows-latest
+    defaults: { run: { working-directory: desktop } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - run: Compress-Archive -Path dist/Blinkless-win32-x64 -DestinationPath ../Blinkless-3.2-windows-x64.zip
+        shell: pwsh
+      - uses: actions/upload-artifact@v4
+        with: { name: windows, path: Blinkless-3.2-windows-x64.zip }
+  android:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: mobile } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: subosito/flutter-action@v2
+        with: { channel: stable, cache: true }
+      - run: flutter pub get
+      - run: flutter test test/logic_test.dart
+      - run: flutter build apk --release --target-platform android-arm64
+      - run: cp build/app/outputs/flutter-apk/app-release.apk ../Blinkless-android.apk
+      - uses: actions/upload-artifact@v4
+        with: { name: android, path: Blinkless-android.apk }
+  release:
+    needs: [windows, android]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { merge-multiple: true }
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_type == 'tag' && github.ref_name || 'v3.2' }}
+          name: Blinkless 3.2 (Windows) · 1.1 (Android)
+          body_path: .github/release-notes.md
+          make_latest: true
+          files: |
+            Blinkless-3.2-windows-x64.zip
+            Blinkless-android.apk
